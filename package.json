@@ -1,0 +1,17 @@
+{
+  "name": "jobtrack",
+  "version": "1.0.0",
+  "description": "JobTrack: MERN job application tracker",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "test": "npm test --prefix server",
+    "test:e2e": "node e2e/ui-flows.js"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "puppeteer-core": "^24.43.1"
+  }
+}
